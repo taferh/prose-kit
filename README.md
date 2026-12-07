@@ -102,7 +102,7 @@ from a file, so each export is a new document.
 **Other agents.** `.pi/` runs the same commands with the pi coding agent, for
 example on a local open model: `.pi/APPEND_SYSTEM.md` tells the agent to do the
 work with its tools, and `.pi/agents/` holds the same reviewer and cold reader.
-The sub-agent extension path in `.pi/settings.json` is local to the author's machine.
+The reviewer and cold reader run as sub-agents, so pi needs a sub-agent extension: add its path under `"extensions"` in `.pi/settings.json`.
 
 ## Layout
 
