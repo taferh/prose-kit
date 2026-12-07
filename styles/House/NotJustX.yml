@@ -1,0 +1,17 @@
+# Contrast constructions: "it's not just X, it's Y" and "not X but Y".
+# Both say what a thing is not before what it is. A strong LLM tell.
+# The harder form "X isn't Y - it's Z" is an error in NegationFirst.yml.
+extends: existence
+message: "'%s': contrast construction. State Y directly."
+level: warning
+ignorecase: true
+tokens:
+  - not just
+  - not only
+  - (?:isn|aren|wasn)[’']t just
+  - is not just
+  - it[’']s not about
+  - more than just
+  # "not a bigger model but a layer" / "not because X but because Y"
+  # Quoted: the "(?: " inside would otherwise be read by YAML as a key.
+  - 'not (?:a |an |the |some )?\w+(?: \w+){0,5}?,? but (?:a |an |the |some |because )?\w+'

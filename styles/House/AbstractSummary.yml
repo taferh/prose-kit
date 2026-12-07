@@ -1,0 +1,12 @@
+# Abstract summary sentence: "Consistency is the gain we measured."
+# An abstract noun, then "is the gain / point / key / lesson / difference",
+# then a short tail. It labels a point instead of showing it. Delete it, or
+# state the concrete fact.
+# Added 2026-11-25 from the author's correction (see style.md -> Rules log).
+extends: existence
+message: "'%s': an abstract summary sentence. Delete it, or state the concrete fact."
+level: warning
+ignorecase: true
+tokens:
+  # Quoted: an unquoted pattern with '(?:' and a colon is read by YAML as a key.
+  - '(?:is|are|was|were) the (?:real |main |big |true |whole |only |actual )?(?:gain|point|key|lesson|difference|catch|takeaway|goal|trick|secret|upshot|crux|win|benefit|payoff|pay-off)(?: (?:we|that|here|behind|in|of|to|for)\b)?'

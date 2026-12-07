@@ -1,0 +1,8 @@
+# Heavy em-dash use reads as machine-written to many readers.
+# Delete this file if you like em dashes.
+extends: existence
+message: "Em dash. Use a full stop, comma, colon or brackets instead."
+level: warning
+nonword: true
+tokens:
+  - '—'

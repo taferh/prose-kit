@@ -1,0 +1,22 @@
+# Signposting: introducing a subject instead of addressing it.
+# "In this section we look at...", "Let's take a look at...", "When it comes
+# to...". Start with the point itself.
+# Added 2026-11-25 (see style.md -> Rules log).
+extends: existence
+message: "'%s' introduces the subject instead of addressing it. Start with the point."
+level: warning
+ignorecase: true
+tokens:
+  - in this (?:section|post|article|piece|blog|series)
+  - this (?:section|post|article|piece) (?:explains|shows|looks at|covers|describes|explores|discusses|examines)
+  - let[’']s (?:look|take a look|start|begin|turn|explore|examine|consider|unpack|break)
+  - let us (?:look|take a look|start|begin|turn|explore|examine|consider)
+  - we will (?:now )?(?:look at|explore|discuss|examine|cover|see|turn to)
+  - (?:now )?(?:we|I) (?:turn|move|come) to
+  - when it comes to
+  - it is important to (?:understand|remember|consider)
+  - as (?:we|I) (?:said|mentioned|noted|saw|discussed) (?:above|earlier|before)
+  - as (?:mentioned|noted|discussed) (?:above|earlier|before)
+  - here[’']s (?:what|why|how)
+  - here is (?:what|why|how)
+  - the (?:topic|subject) of

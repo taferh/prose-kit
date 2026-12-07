@@ -1,0 +1,67 @@
+diff --git a/pieces/ai-writing-under-test/reviews/2026-12-07.reviewed.md b/build/ai-writing-under-test.md
+index 8c1b15a..d944808 100644
+--- a/pieces/ai-writing-under-test/reviews/2026-12-07.reviewed.md
++++ b/build/ai-writing-under-test.md
+@@ -2,15 +2,15 @@
+ 
+ ## Written rules did most of the work
+ 
+-Recently I started writing the Semantic Partners posts with Claude Code. While the drafts came fast, I kept finding the same few sentence patterns that mark text written by a large language model (LLM). Their sentences averaged about 11 words, against about 18 in the posts I had picked as the model, and the same turns of phrase came back from section to section.
++Recently I started writing the posts for my employer, Semantic Partners, with Claude Code. While the drafts came fast, I kept finding the same few sentence patterns that mark text written by a large language model (LLM). Their sentences averaged about 11 words, against about 18 in the posts I had picked as the model, and the same turns of phrase came back from section to section.
+ 
+ At first I corrected them in the chat. For example, when I told the assistant to stop opening a sentence with what a thing is not, it obeyed for the rest of that session. The next session started without the correction.
+ 
+-So I wrote each correction into a style guide that the assistant reads before every draft, much like an AGENTS.md file. Each entry records the date, the sentence I struck and the rule it became. That file did most of the work. Over one week of drafting, 16 of the 24 written drafts complied with the rules I defined.
++So I wrote each correction into a style guide that the assistant reads before every draft, much like an AGENTS.md file. Each entry records the date, the sentence I struck and the rule it became. That file did most of the work. Over one week of drafting, 16 of the 24 written drafts passed the check with no rule broken. The file later became the core of a small kit, a repository with the style guide, the checks and the commands for each step of the writing.
+ 
+ ## A written rule still slips, so each slip has to fail a check
+ 
+-The other 8 drafts broke at least one rule the writer should have considered. [Vale](https://vale.sh), a linter for prose, caught every slip. The rule broken most often, against addressing the reader directly, fired 6 times, although it had been in the style guide for days. Each rule comes from a sentence I struck, such as "Consistency is the gain we measured." or "so nobody has to trace it by hand". Its patterns catch every sentence built the same way. Here is the rule from the second sentence, shortened:
++The other 8 drafts broke at least one rule the assistant should have considered. [Vale](https://vale.sh), a linter for prose, flagged each of them. The rule broken most often, against addressing the reader directly, fired 6 times, although it had been in the style guide for days. Most rules come from a sentence I struck, such as "Consistency is the gain we measured." or "so nobody has to trace it by hand". Their patterns catch every sentence built the same way. Here is the rule from the second sentence, shortened:
+ 
+ ```yaml
+ message: "a benefit stated as a missing burden. Say what the reader gets."
+@@ -21,32 +21,34 @@ tokens:
+   - (?:don|doesn)'t (?:have|need) to
+ ```
+ 
+-A rule works like a regression test in software. When a fixed bug comes back, the test fails. The style guide tells the assistant what to avoid. The check sends every slip back to the assistant, and the assistant fixes the draft.
++A rule works like a regression test in software. When a fixed bug comes back, the test fails. The check sends every slip back to the assistant, and the assistant fixes the draft.
+ 
+ I do not write these patterns myself. When I correct a sentence, the kit's /add-rule command has the assistant write the rule and log it with the sentence that prompted it. The rule counts only once it fires on that sentence.
+ 
+ ## The kit took my posts from a week to about a day
+ 
+-I had two reasons to give my LLM writing a structure. I wanted good, engaging posts that more than one writer could produce, because the style is part of the kit's configuration. And I wanted to publish faster.
++I did not time the posts. My feeling is that the first one, on common problems encountered during AI pilots, took around a week, and I built the kit while I wrote it. The second took two to three days, and the third roughly one day.
+ 
+-The first post was on common problems encountered during AI pilots. It took about a week, and I built the kit while I wrote it. The second post took two to three days, and the third about one day.
++I had two reasons to give my LLM writing a structure. I wanted good, engaging posts that more than one writer could produce, because the style is part of the kit's configuration. And I wanted to publish faster.
+ 
+ ## Reviewing the whole piece once lets the text settle
+ 
+-The kit reviews a post once, as a whole. One round of fixes follows, and a second review reads only the fixes. Then I decide, and the reviewing stops. My third post went through this sequence and took about a day.
++The kit reviews a post once, as a whole. One round of fixes follows, and a second review reads only the fixes. Then I decide, and the reviewing stops.
+ 
+ I added this stop after my second post. There, an AI reviewer ran after every section draft and every revision, and each run took about three to eight minutes. Every run found new faults. One section needed six revisions. Three passes on the whole piece found four, four and two faults, and the last two sat in text written after the pass before.
+ 
+ The fault that mattered was a contradiction between two sections. None of the runs on a single section could find it, because it showed only on the whole piece. The single review of the whole piece is there to catch this kind of fault.
+ 
+-## This post went through the same steps
++## The order of the steps saved the most time
++
++On my second post, wrong figures turned up only during the review. Now the assistant checks the facts before I freeze the outline. And I correct the voice once, in the first section, before the other four exist.
+ 
+-I wrote this post with the kit. First I wrote a brief with `/new-piece`: the reader, the one claim and three takeaways. With `/outline`, the assistant checked every figure against my session logs and the kit's history and kept them in a fact sheet. I froze the outline with `/outline freeze` once its questions had answers.
++This post went through the same steps. First I wrote a brief with `/new-piece`: the reader, the one claim and three takeaways. With `/outline`, the assistant checked the figures against my session logs and the kit's history and kept them in a fact sheet. I froze the outline with `/outline freeze` once its questions had answers.
+ 
+-With `/draft`, a writer drafted the first section alone, and I read it for the voice. Writers then drafted the other four sections at the same time. After that I edited each section by hand.
++With `/draft`, one AI assistant drafted the first section alone, and I read it for the voice. Separate assistants then drafted the other four sections at the same time. After that I edited each section by hand.
+ 
+ Five of my corrections on this post became new rules through `/add-rule`. One sentence in section two read "As in software development, a bug fixed once gets a regression test, so it cannot return unseen." It gave two rules, one against a comparison before the point and one against a vague consequence at the end. Both now fire on that sentence.
+ 
+-The last step is one `/review` of the whole piece, one round of fixes with `/revise` and one `/review changes` that checks only the fixes. TODO(author): the result of the review, once it has run.
++The last step is the single review from the previous section, with `/review`, `/revise` and `/review changes`. On this post, the review found eight faults that blocked publication. The largest was that two simulated readers, who saw only the post, missed the point about the order of the steps. This section now opens with it.
+ 
+-The kit is on [GitHub](https://github.com/taferh/prose-kit). Take one rule, run it on your next AI draft, and tell me in the comments which correction you keep making that should become a rule.
++The kit runs in Claude Code and needs Vale and Python. It is on [GitHub](https://github.com/taferh/prose-kit). Take one rule, run it on your next AI draft, and tell me in the comments which correction you keep making that should become a rule.

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Assembled drafts (rebuilt by scripts/assemble.py)
+build/
+
+# Temporary test files for lint rules
+rule-test-tmp.md
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Editor and OS files
+.DS_Store
+*.swp

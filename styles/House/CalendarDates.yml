@@ -1,0 +1,14 @@
+# Calendar dates for the author's own process: "Late in November I started…",
+# "By 2 December the log held…". The reader does not care when it happened;
+# say "recently", "at first", "a few days later". Dates of a named source
+# (a report, a study) stay.
+# Added 2026-12-07 from the author's correction (see style.md -> Rules log).
+extends: existence
+message: "'%s' dates the author's own process. Say 'recently', 'at first' or 'a few days later', unless it dates a named source."
+level: warning
+ignorecase: true
+scope: paragraph
+tokens:
+  - (?:late|early|mid)[ -](?:in )?(?:January|February|March|April|May|June|July|August|September|October|November|December)
+  - \b\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December)\b
+  - (?:by|since|on|until) (?:January|February|March|April|May|June|July|August|September|October|November|December)\b

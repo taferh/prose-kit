@@ -1,0 +1,24 @@
+# Self-praise and generic calls to action. Show proof instead.
+extends: existence
+message: "'%s': self-praise or a generic call to action. Show proof, or make the offer specific."
+level: error
+ignorecase: true
+tokens:
+  - (?:a |the )?leading provider
+  - industry[- ]leading
+  - market[- ]leading
+  - world[- ]class
+  - best[- ]in[- ]class
+  - award[- ]winning
+  - state[- ]of[- ]the[- ]art
+  - next[- ]generation
+  - innovative solutions?
+  - trusted partner
+  - our (?:expert|experienced|dedicated|talented) team
+  - (?:we are|we're) passionate about
+  - end[- ]to[- ]end solutions?
+  - solutions provider
+  - contact us (?:today|now|to learn more|for more information)
+  - get in touch to (?:learn|find out) more
+  - reach out to (?:learn|find out) more
+  - don[’']t hesitate to (?:contact|reach out)

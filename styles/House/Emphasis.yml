@@ -1,0 +1,34 @@
+# Adjectives and adverbs used only for emphasis. Hedges.yml already lists
+# "very", "really", "truly", "extremely" and similar fillers. Delete the word,
+# or give the fact that earns it.
+# Added 2026-11-25 (see style.md -> Rules log).
+extends: existence
+message: "'%s' only adds emphasis. Delete it, or give the fact that earns it."
+level: warning
+ignorecase: true
+tokens:
+  - crucial(?:ly)?
+  - critically
+  - vital(?:ly)?
+  - powerful(?:ly)?
+  - robust(?:ly)?
+  - clearly
+  - obviously
+  - simply
+  - significantly
+  - remarkabl[ey]
+  - absolutely
+  - completely
+  - totally
+  - deeply
+  - highly
+  - hugely
+  - immensely
+  - profoundly
+  - dramatic(?:ally)?
+  - genuinely
+  - undoubtedly
+  - indeed
+  - of course
+  - needless to say
+  - importantly

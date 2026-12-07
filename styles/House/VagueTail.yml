@@ -1,0 +1,12 @@
+# Vague consequence tail: a sentence that ends on ", so it cannot ..." or
+# ", so it never ...", a consequence in abstract words added after the point.
+# "a bug fixed once gets a regression test, so it cannot return unseen."
+# Say the concrete event in its own sentence: "When a fixed bug comes back,
+# the test fails."
+# Added 2026-12-07 from the author's correction (see style.md -> Rules log).
+extends: existence
+message: "'%s': a vague consequence tail. Say the concrete event in its own sentence."
+level: warning
+ignorecase: true
+tokens:
+  - ', so (?:it|they|that|this|nothing|no one|nobody) (?:cannot|can[’'']t|can never|never|won[’'']t|will not|will never)'

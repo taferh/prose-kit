@@ -1,0 +1,25 @@
+# Orwell's fifth rule: never use a foreign phrase if you can think of an
+# everyday English equivalent.
+# Added 2026-11-25 (see style.md -> Rules log).
+extends: existence
+message: "'%s' is a foreign phrase. Use everyday English."
+level: warning
+ignorecase: true
+tokens:
+  - per se
+  - de facto
+  - vis-[àa]-vis
+  - a priori
+  - a posteriori
+  - inter alia
+  - ad hoc
+  - status quo
+  - raison d[’']être
+  - bona fide
+  - prima facie
+  - sine qua non
+  - ipso facto
+  - mutatis mutandis
+  - in situ
+  - modus operandi
+  - par excellence

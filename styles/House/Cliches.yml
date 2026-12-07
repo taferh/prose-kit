@@ -1,0 +1,44 @@
+# Orwell's first rule: never use a metaphor, simile or other figure of speech
+# you are used to seeing in print. Tired figures that Banned.yml and
+# ExecBuzz.yml do not already list. Replace each with the plain fact.
+# Added 2026-11-25 (see style.md -> Rules log).
+extends: existence
+message: "'%s' is a tired figure of speech. Say the plain fact instead."
+level: warning
+ignorecase: true
+tokens:
+  - silver bullet
+  - black box
+  - double[- ]edged sword
+  - perfect storm
+  - tip of the iceberg
+  - elephant in the room
+  - piece of the puzzle
+  - devil is in the detail
+  - bridges? the gap
+  - pav(?:e|es|ed|ing) the way
+  - la(?:y|ys|id|ying) the groundwork
+  - north star
+  - table stakes
+  - heavy lifting
+  - moving parts
+  - at its core
+  - heart of the matter
+  - wake-up call
+  - rais(?:e|es|ed|ing) the bar
+  - level(?:s|led|ling)? the playing field
+  - outside the box
+  - in a nutshell
+  - step change
+  - front and cent(?:re|er)
+  - hit the ground running
+  - moving target
+  - lion[’']s share
+  - next level
+  - on the same page
+  - boil(?:s|ing)? the ocean
+  - new normal
+  - only time will tell
+  - no-brainer
+  - game plan
+  - the bottom line

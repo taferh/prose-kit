@@ -1,0 +1,2 @@
+This piece ships with planted defects as an exercise (see its brief).
+CI skips it: make all ignores any piece folder that holds a .ci-skip file.

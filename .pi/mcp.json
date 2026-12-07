@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--headless"
+      ],
+      "description": "Web browser: open a page, read its text snapshot or a screenshot, click, type, go back",
+      "exposure": "hidden",
+      "toolExposure": {
+        "browser_navigate": "direct",
+        "browser_navigate_back": "direct",
+        "browser_snapshot": "direct",
+        "browser_click": "direct",
+        "browser_type": "direct",
+        "browser_wait_for": "direct",
+        "browser_tabs": "direct",
+        "browser_close": "direct",
+        "browser_take_screenshot": "direct"
+      }
+    }
+  }
+}

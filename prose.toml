@@ -1,0 +1,28 @@
+# Thresholds for scripts/check.py. Tune to taste.
+
+[paragraph]
+max_sentences = 4          # warning above this (executives skim, often on mobile)
+error_sentences = 6        # error above this (author, 2026-12-03)
+
+[section]
+over_budget = 0.20         # error if a section is >20% over its word budget
+under_budget = 0.40        # warning if >40% under
+max_lists = 1              # warning above this: headings, bullets and bold are no substitute for prose
+bold_in_prose = false      # warning on bold text inside a paragraph
+
+[heading]
+echo_overlap = 0.75        # warning if the first sentence repeats at least this share of the heading's words...
+echo_max_new_words = 3      # ...and adds no more than this many words of its own
+
+[takeaways]                 # the section whose id contains "takeaway"
+numbers = "error"          # a number in figures: details go in the main text
+allow_caps = ["AI", "I"]   # capitalised words that are neither a name nor a project term
+
+[piece]
+total_tolerance = 0.15     # error if the whole piece misses length_words by >15%
+
+[brief]
+required = ["Reader", "Business problem", "Outcome", "Main claim", "Takeaways", "Proof", "Call to action", "Non-goals", "Constraints"]
+
+[vale]
+fail_on = "error"          # "error" or "warning": which Vale level fails the check

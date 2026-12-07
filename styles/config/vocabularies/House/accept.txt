@@ -1,0 +1,11 @@
+SHACL
+SPARQL
+RDF
+OWL
+SKOS
+PROV-O
+GraphDB
+Stardog
+RDF4J
+metaphactory
+pySHACL

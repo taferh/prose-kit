@@ -1,0 +1,37 @@
+# Orwell's second and fourth rules: never use a long word where a short one
+# will do, and prefer everyday English. Long or formal words and their plain
+# swaps. Terms.yml keeps the house terms (and utilise -> use) at error level.
+# Added 2026-11-25 (see style.md -> Rules log).
+extends: substitution
+message: "Use '%s' instead of '%s'."
+level: warning
+ignorecase: true
+swap:
+  approximately: about
+  additional: more
+  assist(?:s|ed|ance)?: help
+  commence(?:s|d)?: start
+  demonstrate(?:s|d)?: show
+  facilitate(?:s|d)?: help
+  leverag(?:e|es|ed|ing): use
+  prior to: before
+  subsequent to: after
+  in the event that: if
+  due to the fact that: because
+  with regard to: about
+  with respect to: about
+  a number of: some
+  at this point in time: now
+  endeavou?r(?:s|ed)?: try
+  sufficient: enough
+  terminate(?:s|d)?: end
+  obtain(?:s|ed)?: get
+  initiate(?:s|d)?: start
+  individuals: people
+  methodology: method
+  functionality: function
+  in excess of: more than
+  whilst: while
+  in light of: because of
+  is able to: can
+  are able to: can

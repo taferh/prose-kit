@@ -1,0 +1,13 @@
+# The "X, not Y" tail: "Two runs are an example, not a rate."
+# States the claim, then denies an alternative nobody raised. A clear LLM
+# pattern. State X and stop.
+# Added 2026-11-25 from the author's correction (see style.md -> Rules log).
+# Ends the earlier exemption for "The claim is consistency, not a better answer."
+# Companions: NegationFirst.yml ("X isn't Y, it's Z"), NotJustX.yml ("not X but Y").
+extends: existence
+message: "'%s': an 'X, not Y' tail. State the claim and drop the denied alternative."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - ',\s+not\s+(?:a|an|the|some|any|just|only|merely|simply|because|by|for|in|on|to|with|from|as|about|one|two)\b'

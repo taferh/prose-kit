@@ -1,0 +1,15 @@
+# Negation-first across two sentences: "The difference isn't speed. It's sight."
+# Same fault as NegationFirst.yml, but the two halves are split by a full stop,
+# so that rule cannot see it. A warning, because an honest negative sentence
+# followed by an unrelated "It is ..." sentence also matches. Read each hit:
+# if the reader never held the denied idea, state the claim directly.
+# Added 2026-11-24 (see style.md -> Rules log).
+extends: existence
+message: "'%s': says what it is not, then what it is, across two sentences. State the claim directly."
+level: warning
+ignorecase: true
+tokens:
+  # "aren't quirks. They're a feature"
+  - (?:isn|aren|wasn|weren)[’']t (?:just |only |simply |merely |a |an |the |some |about )?[^.!?\n]{1,40}?\.\s+(?:it|they|this|that|these|those|we)(?:[’']?(?:s|re)|\s+(?:is|are|was|were))
+  # "is not a quirk. It is a feature"
+  - (?:is|are|was|were) not (?:just |only |simply |merely |a |an |the |some |about )?[^.!?\n]{1,40}?\.\s+(?:it|they|this|that|these|those|we)(?:[’']?(?:s|re)|\s+(?:is|are|was|were))

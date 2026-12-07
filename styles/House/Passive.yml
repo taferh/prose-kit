@@ -1,0 +1,7 @@
+extends: existence
+message: "'%s' may be passive. Name who does it, if you can."
+level: suggestion
+ignorecase: true
+raw:
+  - \b(?:am|are|were|being|is|been|was|be)\b\s+
+  - (?:\w+ed|built|done|found|given|held|known|made|seen|shown|taken|written)\b

@@ -1,0 +1,15 @@
+# Speaking for other people: "A team that edits AI drafts by hand pays this cost
+# on every document." The author knows their own case; some teams already have
+# a setup that works. State the author's experience as theirs, or cite a source
+# for what others do.
+# Added 2026-12-07 from the author's correction (see style.md -> Rules log).
+extends: existence
+message: "'%s' speaks for other people. Say it from your own case, or give the source that shows others do it."
+level: warning
+ignorecase: true
+scope: paragraph
+tokens:
+  - a team that
+  - teams that
+  - (?:most|every|all|any) (?:teams?|companies|organi[sz]ations|engineers|practitioners|writers|readers|people)
+  - everyone (?:who|knows)

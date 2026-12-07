@@ -1,0 +1,13 @@
+# Framed opener: a sentence that starts with a comparison frame and puts the
+# point after the comma. "As in software development, a bug fixed once gets a
+# regression test, so it cannot return unseen." "Similar to software
+# development, ..." The reader waits for the point. Start with the point and
+# give the comparison its own sentence: "A rule works like a regression test."
+# Added 2026-12-07 from the author's correction (see style.md -> Rules log).
+extends: existence
+message: "'%s': a comparison frame before the point. Start with the point; give the comparison its own sentence."
+level: warning
+ignorecase: true
+scope: sentence
+raw:
+  - '^(?:As (?:in|with)|Like in|Similar(?:ly)? to|Just (?:as|like)|Much like|In the same way as)\b[^,]{0,40},'

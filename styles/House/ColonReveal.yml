@@ -1,0 +1,15 @@
+# Colon reveal: a clause that ends in a colon and then delivers the point.
+# "The question was plain: what are the warning signs...", "The result: ...",
+# "A simple test shows whether the team can trust the answers: it asks ..."
+# Strongly reads as machine-written. State the point in a plain sentence.
+# A warning, because a colon before a genuine list or definition may stay;
+# read each hit. A colon at the end of a line before a bulleted list does
+# not match. Times (08:46) and links do not match.
+# Added 2026-11-25 from the author's correction (see style.md -> Rules log).
+extends: existence
+message: "'%s': a colon reveal. State the point in a plain sentence; keep a colon only before a real list or definition."
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - '\b\w+(?:[ ]+\w+){0,3}:[ ]+["“]?\w+'

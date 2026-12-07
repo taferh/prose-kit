@@ -1,0 +1,20 @@
+# Executive buzzwords. CEOs and CTOs read these all day and skip past them.
+extends: existence
+message: "'%s' is an executive buzzword. Name the specific outcome instead."
+level: warning
+ignorecase: true
+tokens:
+  - digital transformation
+  - transformation journey
+  - data[- ]driven (?:decisions?|organi[sz]ations?|culture)
+  - actionable insights?
+  - single pane of glass
+  - move the needle
+  - low[- ]hanging fruit
+  - future[- ]proof(?:ed|ing)?
+  - drive (?:value|growth|innovation)
+  - unlock value
+  - value proposition
+  - best practices?
+  - empower(?:s|ing)? (?:your|teams|organi[sz]ations)
+  - at scale

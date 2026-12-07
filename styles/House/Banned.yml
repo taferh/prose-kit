@@ -1,0 +1,41 @@
+# Words and phrases that mark text as generic or machine-written.
+# Every time you strike a phrase by hand, add it here (see /add-rule).
+extends: existence
+message: "Banned phrase: '%s'. Say the specific thing instead."
+level: error
+ignorecase: true
+tokens:
+  - delve
+  - delves
+  - delving
+  - tapestry
+  - a testament to
+  - in today[’']s (?:fast-paced|digital|ever-changing|ever-evolving|data-driven) (?:world|landscape|era)
+  - ever-evolving
+  - it[’']s worth noting
+  - it is worth noting
+  - it[’']s important to note
+  - it is important to note
+  - unlock(?:s|ing)? the (?:power|potential|value)
+  - game[- ]changer
+  - game[- ]changing
+  - seamless(?:ly)?
+  - cutting[- ]edge
+  - revolutioni[sz]e[sd]?
+  - paradigm shift
+  - synergy
+  - synergies
+  - holistic(?:ally)?
+  - embark(?:s|ed|ing)? on
+  - navigate the complexit(?:y|ies)
+  - plays? an? (?:crucial|pivotal|vital|key) role
+  - at the end of the day
+  - in conclusion
+  - let[’']s dive in
+  - deep dive
+  - dive into
+  - in the realm of
+  - harness(?:es|ing)? the power
+  - elevate your
+  - stands? as a
+  - serves? as a testament

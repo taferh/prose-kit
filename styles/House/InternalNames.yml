@@ -1,0 +1,12 @@
+# A rule named by its internal identifier: "House.PointingAtReader fired 6 times".
+# The reader does not know the kit's names. Say what the rule does ("the rule
+# against addressing the reader"), and define a term such as "warning" before
+# using it.
+# Added 2026-12-07 from the author's correction (see style.md -> Rules log).
+extends: existence
+message: "'%s' is an internal name. Say what the rule does in plain words."
+level: warning
+scope: paragraph
+tokens:
+  - House\.\w+
+  - Vale\.\w+

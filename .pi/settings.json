@@ -1,0 +1,4 @@
+{
+  "prompts": ["../.claude/commands"],
+  "extensions": ["/run/media/htafer/Work/localClaude/scripts/pi-ext/subagent"]
+}

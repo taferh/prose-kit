@@ -1,0 +1,16 @@
+# Negative benefit: "so nobody has to trace it by hand".
+# States a benefit as the absence of a burden. Say what the reader gets:
+# "making it automatically traceable".
+# Added 2026-11-25 from the author's correction (see style.md -> Rules log).
+extends: existence
+message: "'%s': a benefit stated as a missing burden. Say what the reader gets, in positive words."
+level: warning
+ignorecase: true
+tokens:
+  - (?:nobody|no one|no-one) (?:has|have|needs?) to
+  - no (?:more )?need to
+  - without (?:having|needing) to
+  - never (?:has|have|needs?) to
+  - (?:don|doesn|didn|won)[’']t (?:have|need) to
+  - (?:do|does|did|will) not (?:have|need) to
+  - no longer (?:has|have|needs?) to

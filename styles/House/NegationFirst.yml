@@ -1,0 +1,17 @@
+# Negation-first: "X isn't Y - it's Z". Says what a thing is not before what
+# it is. Unintelligible on first read and a strong LLM tell. State Z directly:
+# "Hallucinations are a foundational feature of generative AI."
+# Added 2026-11-24 from the author's correction (see style.md -> Rules log).
+# Companion: NotJustX.yml catches "not just X" and "not X but Y" as warnings.
+# Companion: NegationFirstPeriod.yml catches the two-sentence form
+# ("isn't speed. It's sight.") as a warning. One Vale rule file has one level,
+# so it cannot live in this error-level file.
+extends: existence
+message: "'%s': says what it is not before what it is. Drop the negation and state the claim."
+level: error
+ignorecase: true
+tokens:
+  # "aren't quirks - they're a feature" / "isn't a bug, it's a feature"
+  - (?:isn|aren|wasn|weren)[’']t (?:just |only |simply |merely |a |an |the |some |about )?[^.!?\n]{1,40}?[,;:—–-]+\s*(?:it|they|this|that|these|those|he|she|we|you|there)(?:[’']?(?:s|re)|\s+(?:is|are|was|were))
+  # "is not a quirk; it is a feature"
+  - (?:is|are|was|were) not (?:just |only |simply |merely |a |an |the |some |about )?[^.!?\n]{1,40}?[,;:—–-]+\s*(?:it|they|this|that|these|those|he|she|we|you|there)(?:[’']?(?:s|re)|\s+(?:is|are|was|were))

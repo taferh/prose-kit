@@ -1,0 +1,24 @@
+# Intensifiers and hedges. Usually deletable with no loss.
+extends: existence
+message: "'%s' is usually filler. Delete it or replace it with a fact."
+level: warning
+ignorecase: true
+tokens:
+  - very
+  - really
+  - quite
+  - somewhat
+  - arguably
+  - basically
+  - essentially
+  - actually
+  - literally
+  - incredibly
+  - extremely
+  - truly
+  - fundamentally
+  - in order to
+  - a wide range of
+  - a variety of
+  - various
+  - numerous

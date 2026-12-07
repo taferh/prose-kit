@@ -1,0 +1,14 @@
+# Pointing at the reader: "Your pilot stalled", "You probably know the sequence".
+# Tell a story about people the reader recognises ("A stalled AI pilot follows
+# a common pattern") and let the reader find themselves in it.
+# A warning, and only in body paragraphs: headings, the closing list of
+# questions and the call to action may address the reader on purpose.
+# Added 2026-11-25 from the author's correction (see style.md -> Rules log).
+extends: existence
+message: "'%s' points at the reader. Tell it from your own case or about a named person, unless this is the closing questions or the call to action."
+level: warning
+ignorecase: true
+scope: paragraph
+tokens:
+  - you(?:rs?|rself|rselves)?
+  - you[’'](?:re|ve|ll|d)

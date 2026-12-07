@@ -1,0 +1,15 @@
+extends: capitalization
+message: "Heading '%s' should be in sentence case."
+level: warning
+scope: heading
+match: $sentence
+exceptions:
+  - SHACL
+  - SPARQL
+  - RDF
+  - OWL
+  - SKOS
+  - CI
+  - Claude
+  - Git
+  - GitHub

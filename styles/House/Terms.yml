@@ -1,0 +1,15 @@
+# One concept, one term. Left side: what to flag. Right side: house term.
+# Edit freely; this is where terminology drift gets caught.
+extends: substitution
+message: "Use '%s' instead of '%s'."
+level: error
+ignorecase: false
+swap:
+  '\bShacl\b': SHACL
+  '\bSparql\b': SPARQL
+  '\b(?:triplestore|tripple store|triple-store)\b': triple store
+  '\bknowledge-graph\b': knowledge graph
+  '\blinked-data\b': linked data
+  '\be-mail\b': email
+  '\bdata set\b': dataset
+  '\b(?:utili[sz]e|utili[sz]es|utili[sz]ed)\b': use

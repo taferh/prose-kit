@@ -1,0 +1,29 @@
+# Acronyms must be spelled out on first use: "Shapes Constraint Language (SHACL)".
+extends: conditional
+message: "Spell out '%s' on first use, e.g. 'Full Name (ACRONYM)'."
+level: warning
+ignorecase: false
+first: '\b([A-Z]{3,6})\b'
+second: '(?:\b[A-Z][a-z]+ )+\(([A-Z]{3,6})\)'
+# Acronyms your readers already know. Tune per audience.
+# Note: Vale lints each section file separately, so a definition in section 02
+# doesn't carry over to section 03. Put acronyms the whole piece relies on here,
+# or define them once in the assembled build (vale build/<slug>.md).
+exceptions:
+  - RDF
+  - SHACL
+  - SPARQL
+  - OWL
+  - SKOS
+  - API
+  - CSV
+  - HTML
+  - HTTP
+  - HTTPS
+  - JSON
+  - PDF
+  - SQL
+  - URL
+  - XML
+  - YAML
+  - TODO
