@@ -8,4 +8,4 @@ Five of my corrections on this post became new rules through `/add-rule`. One se
 
 The last step is the single review from the previous section, with `/review`, `/revise` and `/review changes`. On this post, the review found eight faults that blocked publication. The largest was that two simulated readers, who saw only the post, came away with only half of its main point. I cut the part they could not follow.
 
-The kit runs in Claude Code and needs Vale and Python. It is on [GitHub](https://github.com/taferh/prose-kit). Take one rule, run it on your next AI draft, and tell me in the comments which correction you keep making that should become a rule.
+The kit runs in Claude Code and needs Vale and Python. It is on [GitHub](https://github.com/taferh/prose-kit).
