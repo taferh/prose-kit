@@ -60,10 +60,12 @@
 
 
 
-- [03-week-to-a-day] (deferred) Which Semantic Partners post to link. Draft without a link; add it before publishing.
+- [03-week-to-a-day] (closed 2026-12-07) Which Semantic Partners post to link. The author decided: no link.
 
 - The kit runs in Claude Code and needs Vale and Python: `scripts/check.py` is Python and runs Vale; the commands are Claude Code slash commands in `.claude/commands/`. (source: the repository, checked 2026-12-07)
 
 - 2026-12-07: the author dropped the claim "The order of the steps saved the most time" from section 05; the reader could not follow it. Section 05 is the walkthrough of this post, heading "How I wrote this post with the kit". The author accepts that C1 (the order of the work) may not come across.
 
 - 2026-12-07: the outside passages A to F are removed from `style.md`, and the Rules log no longer names their author or company. The voice exemplars are G to J only.
+
+- 2026-12-07: exemplars G to I, the author's paragraphs from published Semantic Partners posts, stay in `style.md` when the repository is public (the author's decision).
